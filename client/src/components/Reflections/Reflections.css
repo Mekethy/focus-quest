@@ -1,0 +1,179 @@
+.reflection-page {
+  min-height: calc(100vh - 64px);
+  background: #0f0f1a;
+  padding: 2rem;
+}
+
+.reflection-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.reflection-header .quest-complete-banner {
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.reflection-header .quest-complete-banner h1 {
+  color: #2ed573;
+  font-size: 1.8rem;
+  margin-bottom: 0.25rem;
+}
+
+.reflection-header .quest-complete-banner p {
+  color: #a8a8b3;
+  font-size: 0.9rem;
+}
+
+.completion-bar {
+  height: 4px;
+  background: linear-gradient(90deg, #2ed573, #1e90ff, #e94560);
+  border-radius: 2px;
+  max-width: 600px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.reflection-card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 16px;
+  padding: 2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.reflection-card h2 {
+  color: #e94560;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.mood-selector {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.mood-option {
+  flex: 1;
+  padding: 0.6rem;
+  background: #0f0f1a;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+  color: #a8a8b3;
+  cursor: pointer;
+  text-align: center;
+  font-size: 0.8rem;
+  transition: all 0.3s ease;
+}
+
+.mood-option:hover {
+  border-color: #e94560;
+}
+
+.mood-option.selected {
+  border-color: #e94560;
+  background: rgba(233, 69, 96, 0.15);
+  color: #e94560;
+}
+
+.reflection-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.support-message {
+  padding: 1rem 1.25rem;
+  border-radius: 12px;
+  margin-bottom: 1.25rem;
+  border: 1px solid;
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.support-message p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.support-comfort {
+  background: rgba(30, 144, 255, 0.08);
+  border-color: rgba(30, 144, 255, 0.3);
+  color: #7ec8e3;
+}
+
+.support-encourage {
+  background: rgba(245, 166, 35, 0.08);
+  border-color: rgba(245, 166, 35, 0.3);
+  color: #f5d080;
+}
+
+.support-motivate {
+  background: rgba(46, 213, 115, 0.08);
+  border-color: rgba(46, 213, 115, 0.3);
+  color: #7ee8a8;
+}
+
+.support-celebrate {
+  background: rgba(255, 215, 0, 0.08);
+  border-color: rgba(255, 215, 0, 0.3);
+  color: #ffe066;
+}
+
+.reflection-saved {
+  text-align: center;
+  padding: 4rem 2rem;
+  max-width: 500px;
+  margin: 0 auto;
+  animation: fadeIn 0.5s ease;
+}
+
+.saved-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.reflection-saved h2 {
+  color: #2ed573;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.reflection-saved p {
+  color: #a8a8b3;
+  font-size: 1rem;
+}
+
+.banner-skipped {
+  border-color: rgba(30, 144, 255, 0.3) !important;
+  background: linear-gradient(135deg, #1a1a2e, #162240) !important;
+}
+
+.banner-skipped h1 {
+  color: #1e90ff !important;
+}
+
+.banner-quest-title {
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  margin-top: 0.25rem;
+}
+
+.banner-message {
+  color: #a8a8b3;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  line-height: 1.4;
+}

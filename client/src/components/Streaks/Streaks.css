@@ -1,0 +1,44 @@
+.streak-cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1rem;
+  max-width: 900px;
+  margin: 0 auto 1.5rem auto;
+}
+
+.streak-card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.streak-card:hover {
+  border-color: #e94560;
+  transform: translateY(-2px);
+}
+
+.streak-card .streak-icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+}
+
+.streak-card .streak-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.streak-card .streak-label {
+  font-size: 0.8rem;
+  color: #a8a8b3;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .streak-cards {
+    grid-template-columns: 1fr;
+  }
+}
